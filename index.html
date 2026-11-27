@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zamonaviy oq kalkulyator: HTML, CSS va JavaScript">
+  <title>Kalkulyator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calc" aria-label="Kalkulyator">
+    <section class="screen" aria-live="polite">
+      <button class="back" id="back" aria-label="Oxirgi raqamni o'chirish">⌫</button>
+      <div class="expr" id="expr"></div>
+      <div class="out" id="out">0</div>
+    </section>
+
+    <section class="keys" id="keys">
+      <button class="key fn" data-act="clear" aria-label="Hammasini tozalash">C</button>
+      <button class="key fn" data-act="neg" aria-label="Ishorani almashtirish">±</button>
+      <button class="key fn" data-act="pct" aria-label="Foiz">%</button>
+      <button class="key op" data-op="÷" aria-label="Bo'lish">÷</button>
+
+      <button class="key" data-num="7">7</button>
+      <button class="key" data-num="8">8</button>
+      <button class="key" data-num="9">9</button>
+      <button class="key op" data-op="×" aria-label="Ko'paytirish">×</button>
+
+      <button class="key" data-num="4">4</button>
+      <button class="key" data-num="5">5</button>
+      <button class="key" data-num="6">6</button>
+      <button class="key op" data-op="−" aria-label="Ayirish">−</button>
+
+      <button class="key" data-num="1">1</button>
+      <button class="key" data-num="2">2</button>
+      <button class="key" data-num="3">3</button>
+      <button class="key op" data-op="+" aria-label="Qo'shish">+</button>
+
+      <button class="key zero" data-num="0">0</button>
+      <button class="key" data-act="dot" aria-label="Kasr nuqtasi">.</button>
+      <button class="key eq" data-act="eq" aria-label="Natija">=</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
